@@ -38,7 +38,7 @@
     "crxjs"
   ],
   "author": "author",
-  "packageManager": "pnpm@12.20.0",
+  "packageManager": "pnpm@12.23.0",
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
