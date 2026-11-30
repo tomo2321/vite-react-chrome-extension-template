@@ -1,4 +1,4 @@
-#!/usr/bin/env tsx
+#!/usr/bin/env vpx
 
 /**
  * MCP Config Sync Script
@@ -14,8 +14,10 @@
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
+
 import { Command, InvalidArgumentError } from "commander";
 import { parse as parseToml, stringify as stringifyToml } from "smol-toml";
+
 import {
   type AgentId,
   type McpSource,
@@ -76,7 +78,7 @@ const program = new Command()
         .map(([id, t]) => `${id} (${t.file})`)
         .join(", ")}`,
   )
-  // lint-staged appends the staged paths; they are not needed
+  // `vp staged` appends the staged paths; they are not needed
   .argument("[files...]", "ignored")
   .option("--check", "exit with code 1 if any generated file is out of date")
   .option(

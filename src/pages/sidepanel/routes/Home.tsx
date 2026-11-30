@@ -1,7 +1,9 @@
+import viteLogo from "/vite.svg";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import viteLogo from "/vite.svg";
+
 import reactLogo from "../../../assets/react.svg";
+
 import "../App.css";
 
 function Home() {

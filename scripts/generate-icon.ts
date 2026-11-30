@@ -1,4 +1,4 @@
-#!/usr/bin/env tsx
+#!/usr/bin/env vpx
 
 /**
  * Icon Generator Script
@@ -10,6 +10,7 @@
  */
 
 import { resolve } from "node:path";
+
 import { Command, InvalidArgumentError } from "commander";
 import sharp from "sharp";
 

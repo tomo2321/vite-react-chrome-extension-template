@@ -18,8 +18,8 @@ mcp-servers.local.json      (optional, git-ignored — personal overrides)
 The sync runs automatically:
 
 - on `pnpm install` / `pnpm setup` (the `prepare` script)
-- after `git checkout` and `git merge` / `git pull` (husky `post-checkout` and `post-merge` hooks)
-- on commit, when `mcp-servers.json` is staged (lint-staged)
+- after `git checkout` and `git merge` / `git pull` (`.vite-hooks/post-checkout` and `post-merge`)
+- on commit, when `mcp-servers.json` is staged (`vp staged`)
 
 To run it by hand:
 
@@ -253,15 +253,15 @@ Add an entry to `mcp-servers.json`. Each server is either a local command (stdio
       "description": "What it does",
       "command": "npx",
       "args": ["-y", "some-mcp-server"],
-      "env": { "API_KEY": "${env:API_KEY}" }
+      "env": { "API_KEY": "${env:API_KEY}" },
     },
     "my-remote": {
       "description": "What it does",
       "enabled": false,
       "url": "https://example.com/mcp",
-      "headers": { "Authorization": "Bearer ${env:MY_TOKEN}" }
-    }
-  }
+      "headers": { "Authorization": "Bearer ${env:MY_TOKEN}" },
+    },
+  },
 }
 ```
 

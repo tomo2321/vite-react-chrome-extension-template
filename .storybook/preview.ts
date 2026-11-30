@@ -1,4 +1,5 @@
 import type { Preview } from "@storybook/react-vite";
+
 import "../src/shared/index.css";
 import { installChromeMock } from "../src/test/chrome-mock";
 

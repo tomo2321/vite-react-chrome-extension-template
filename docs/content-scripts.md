@@ -80,7 +80,9 @@ subtree: styles inside never affect the host page, and host-page styles never af
 // src/content/apps/your-app/index.tsx
 import React from "react";
 import ReactDOM from "react-dom/client";
+
 import App from "./App";
+
 import styles from "./style.css?inline"; // bundled as a string, not injected into <head>
 
 const HOST_ID = "crx-your-app-host";

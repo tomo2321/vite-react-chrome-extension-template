@@ -34,7 +34,7 @@ run. All stubs are `vi.fn()`, so tests can assert on calls and override return v
 clears call history **and** any custom implementations. Set up mock behaviour in `beforeEach`:
 
 ```tsx
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 
 describe("MyComponent", () => {
   beforeEach(() => {
@@ -76,7 +76,7 @@ fragment. Snapshots live in `__snapshots__/` next to the test file.
 After an **intentional** UI change, update snapshots:
 
 ```bash
-pnpm vitest run -u --project=unit
+pnpm test -u --project=unit
 ```
 
 Review the diff in `__snapshots__/` before committing to confirm only expected markup changed.

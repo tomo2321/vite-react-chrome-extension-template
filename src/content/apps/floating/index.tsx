@@ -1,6 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+
 import App from "./App";
+
 // `?inline` imports the CSS as a plain string so it can be injected
 // into the Shadow DOM instead of being appended to the host document's <head>.
 import styles from "./style.css?inline";
