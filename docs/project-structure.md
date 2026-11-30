@@ -28,9 +28,8 @@ vite-react-chrome-extension-template/
 │       │   └── geometry.ts   # Shared TypeScript types (e.g. Position)
 │       └── utils/
 │           └── url.ts        # toExtUrl() — converts asset paths for content scripts
-├── vite.config.ts        # Vite + CRXJS + Tailwind CSS configuration
-├── biome.json            # Biome linter / formatter configuration
-├── dprint.json           # dprint formatter configuration (Markdown, YAML)
+├── vite.config.ts        # Vite+ config: Vite/CRXJS/Tailwind + Oxlint, Oxfmt and staged hooks
+├── .vite-hooks/          # Git hook scripts (pre-commit, post-checkout, post-merge)
 ├── mise.toml             # Tool version pins (Node.js, pnpm)
 └── package.json          # Scripts and dependencies
 ```

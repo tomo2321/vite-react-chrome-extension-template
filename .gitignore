@@ -39,3 +39,4 @@ mcp-servers.local.json
 .gemini/
 .codex/
 opencode.json
+.vitest/

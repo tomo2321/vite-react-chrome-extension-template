@@ -12,7 +12,7 @@ A batteries-included template for building Chrome extensions with **Vite**, **Re
 - **Tailwind CSS v4** — utility-first CSS available in all pages and content scripts
 - **In-page routing** — side panel uses `MemoryRouter` from React Router v7
 - **Icon generator** — CLI script to generate PNG icons from text labels
-- **Biome + dprint** — fast linting and formatting with pre-commit hooks via Husky
+- **[Vite+](https://viteplus.dev)** — unified toolchain: Oxlint + Oxfmt linting/formatting, Vitest, and Git hooks from one `vite.config.ts`
 - **Vitest** — unit and component tests with jsdom, 100% coverage on all example components
 - **Storybook 10** — component development and browser-based story tests via Playwright
 
@@ -63,7 +63,7 @@ All example components ship with:
 
 Coverage is reported to `coverage/coverage-summary.json` (machine-readable) and `coverage/index.html`
 (interactive). Update snapshots after intentional UI changes with
-`pnpm vitest run -u --project=unit`.
+`pnpm test -u --project=unit`.
 
 ## Documentation
 

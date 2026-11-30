@@ -1,6 +1,8 @@
-import { useEffect, useState } from "react";
 import viteLogo from "/vite.svg";
+import { useEffect, useState } from "react";
+
 import reactLogo from "../../assets/react.svg";
+
 import "./App.css";
 
 const STORAGE_KEY = "options_count";
@@ -20,14 +22,14 @@ function App() {
   const increment = () => {
     setCount((prev) => {
       const next = prev + 1;
-      chrome.storage.local.set({ [STORAGE_KEY]: next });
+      void chrome.storage.local.set({ [STORAGE_KEY]: next });
       return next;
     });
   };
 
   const reset = () => {
     setCount(0);
-    chrome.storage.local.set({ [STORAGE_KEY]: 0 });
+    void chrome.storage.local.set({ [STORAGE_KEY]: 0 });
   };
 
   return (

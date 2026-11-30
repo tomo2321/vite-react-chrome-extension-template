@@ -1,0 +1,1 @@
+vpx scripts/sync-mcp.ts --quiet || true

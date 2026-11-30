@@ -43,7 +43,7 @@ Routes are defined in `src/pages/sidepanel/App.tsx` using React Router v7:
     <Route path="/" element={<Home />} />
     <Route path="/detail" element={<Detail />} />
   </Routes>
-</MemoryRouter>;
+</MemoryRouter>
 ```
 
 Add route components under `src/pages/sidepanel/routes/`.

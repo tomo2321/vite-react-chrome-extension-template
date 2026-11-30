@@ -1,5 +1,5 @@
 // @vitest-environment node
-/** biome-ignore-all lint/suspicious/noTemplateCurlyInString: fixtures use literal ${env:VAR} placeholders */
+import { describe, expect, it } from "vite-plus/test";
 
 import {
   convertEnv,
